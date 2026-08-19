@@ -1,0 +1,6 @@
+{
+  "name": "SafeCircle",
+  "description": "Human-centered personal safety network with active safety sessions, smart emergency response, community risk intelligence, and live campus monitoring.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
